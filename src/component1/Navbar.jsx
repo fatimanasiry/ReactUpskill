@@ -1,12 +1,11 @@
 import { navigation_constants } from "../Constant/Indexx";
-import NAVIGATION_STYLES from "../Constant/Style";
 
 export default function Navbar() {
   return (
-    <div>
+    <div className="flex justify-center gap-5">
       {navigation_constants.map((item) => (
         <div>
-          <a key={item.id} className={`${NAVIGATION_STYLES.LAYOUT}`} href="#">
+          <a key={item.id} className="text-green-800" href="#">
             {item.title}
           </a>
         </div>

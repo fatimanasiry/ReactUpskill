@@ -3,7 +3,6 @@ export const NAVIGATION_STYLES = {
   ACTIVE:
     "px-4 py-2 font-bold border-b-2 border-indigo-600 text-indigo-800 cursor-pointer",
   INACTIVE: "px-4 py-2 text-gray-600 hover:text-indigo-600 cursor-pointer",
-  LAYOUT: "flex justify-center",
 };
 
 export const FEATURE_STYLES =
@@ -26,4 +25,8 @@ export const USER_ROLE_STYLES = {
 export const APP_SETTINGS_STYLES = {
   ENABLED: "px-3 py-1 rounded bg-green-500 text-white text-sm font-medium",
   DISABLED: "px-3 py-1 rounded bg-gray-400 text-white text-sm font-medium",
+};
+
+export const Last = {
+  layout: "flex gap-5",
 };
