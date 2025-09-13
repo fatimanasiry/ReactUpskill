@@ -12,7 +12,7 @@ export const feature_constants = {
   offline_mode: "OFFLINE_MODE",
   multi_language: "MULTI_LANGUAGE",
   voice_assistant: "VOICE_ASSISTANT",
-};
+};ekj+w7\
 
 export const feedback_constants = {
   type: {
